@@ -26,6 +26,6 @@ The DURAARK System opens up in your browser:
 
 ![DURAARK System started](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/duraark-workbench.jpg)
 
-## Development
+## Update the DURAARK System
 
-This respository contains scripts to releases an installer image for Windows and Linux on Docker Hub and to create a Windows NSIS installer executable to install the 'duraark-system'.
+To update the system simply execute the **duraark-update** executable which comes with the installer. After the update is finished use the **duraark-start** executable to restart the system.
