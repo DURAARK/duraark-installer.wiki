@@ -7,11 +7,11 @@ Currently we provide the following components:
 
 If you experience problems with the execution of the scripts have a look at the **Troubleshooting** section at the end of this page.
 
-## duraark-pc2bim
+# duraark-pc2bim
 
 This component extracts a BIM model from a given point cloud file. 
 
-### Usage 
+## Usage 
 
 To use it first copy the point cloud file to the folder
 
@@ -39,7 +39,7 @@ C:\Users\duraark-storage\test\Nygade_Scan1005-1006.e57.ifc
 
 with the reconstructed BIM model in IFC format.
 
-## duraark-e57-metadata
+# duraark-e57-metadata
 
 This component extracts metadata from a given point cloud file and ouputs the data into a JSON file.
 
@@ -71,7 +71,7 @@ C:\Users\duraark-storage\test\Nygade_Scan1005-1006.e57.json
 
 with the metadata in JSON format.
 
-### Troubleshooting
+# Troubleshooting
 
 * It is mandatory to provide the path to the files for a component **relativ** to the folder
 
