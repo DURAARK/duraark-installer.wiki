@@ -19,3 +19,7 @@ After that click on the cog symbol (see marker '2'). This opens a window where y
 The DURAARK System opens up in your browser:
 
 ![DURAARK System started](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/duraark-workbench.jpg)
+
+### Restarting the system
+
+When your computer is retstarted the DURAARK System will not be started automatically. To start it again execute the ```duraark-start``` executable in the downloaded and unzipped **duraark-installer-vx.x.x** folder ('x.x.x' stands for the version number).
