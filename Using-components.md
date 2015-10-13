@@ -27,13 +27,13 @@ C:\Users\duraark-storage\test\Nygade_Scan1005-1006.e57
 
 After the file is copied open a command line and navigate to the *duraark-installer-windows-x.x.x/components* folder (where *x.x.x* is the version number of the downloaded installer). There you have th script ```duraark-pc2bim.bat``` which expects the path to the E57 file as its only parameter. The path to the file has to be relative to the *C:\Users\duraark-storage* folder, so in our example the command line to call the script looks like this:
 
-| Ensure that your command line is navigated to the the *duraark-installer-windows-x.x.x/components* folder!
+> Ensure that your command line is navigated to the the *duraark-installer-windows-x.x.x/components* folder.
 
 ```
 duraark-pc2bim.bat test/Nygade_Scan1005-1006.e57
 ``` 
 
-| Be aware to use a slash '***/***' instead of a back-slash '***\***' which would be normal on Windows.
+> Be aware to use a slash '***/***' instead of a back-slash '***\***' which would be normal on Windows.
 
 When the script finished it will output the file
 
@@ -63,13 +63,13 @@ C:\Users\duraark-storage\test\Nygade_Scan1005-1006.e57
 
 After the file is copied open a command line and navigate to the *duraark-installer-windows-x.x.x/components* folder (where *x.x.x* is the version number of the downloaded installer). There you have th script ```duraark-e57-metadata.bat``` which expects the path to the E57 file as its only parameter. The path to the file has to be relative to the *C:\Users\duraark-storage* folder, so in our example the command line to call the script looks like this:
 
-| Ensure that your command line is navigated to the the *duraark-installer-windows-x.x.x/components* folder!
+> Ensure that your command line is navigated to the the *duraark-installer-windows-x.x.x/components* folder.
 
 ```
 duraark-e57-metadata.bat test/Nygade_Scan1005-1006.e57
 ``` 
 
-| Be aware to use a slash '***/***' instead of a back-slash '***\***' which would be normal on Windows.
+> Be aware to use a slash '***/***' instead of a back-slash '***\***' which would be normal on Windows.
 
 
 When the script finished it will output the file
