@@ -19,7 +19,3 @@ After that click on the cog symbol (see marker '2'). This opens a window where y
 The DURAARK System opens up in your browser:
 
 ![DURAARK System started](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/duraark-workbench.jpg)
-
-## Update the DURAARK System
-
-To update the system simply execute the **duraark-update** executable which comes with the installer. After the update is finished use the **duraark-start** executable to restart the system.
