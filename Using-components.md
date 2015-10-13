@@ -5,6 +5,8 @@ Currently we provide the following components:
 * duraark-pc2bim (Reconstructs a BIM model from an E57 point cloud file)
 * duraark-e57-metadata (Extracts metadata from an E57 point cloud file)
 
+If you experience problems with the execution of the scripts have a look at the **Troubleshooting** section at the end of this page.
+
 ## duraark-pc2bim
 
 This component extracts a BIM model from a given point cloud file. 
@@ -68,3 +70,13 @@ C:\Users\duraark-storage\test\Nygade_Scan1005-1006.e57.json
 ```
 
 with the metadata in JSON format.
+
+### Troubleshooting
+
+* It is mandatory to provide the path to the files for a component **relativ** to the folder
+
+```
+C:\Users\duraark-storage
+```
+
+* It is mandatory to use the path separator **/** instead of the Windows common **\**
