@@ -79,4 +79,4 @@ with the metadata in JSON format.
 C:\Users\duraark-storage
 ```
 
-* It is mandatory to use the path separator **/** instead of the Windows common **\**
+* It is mandatory to use the path separator '**/**' instead of the Windows common '**\**', e.g. ```test/Nygade_Scan1005-1006.e57``` instead of ```test\Nygade_Scan1005-1006.e57```
