@@ -2,8 +2,8 @@ The DURAARK System comes with a set of components which can be directly used on 
 
 Currently we provide the following components:
 
-* duraark-pc2bim (Reconstructs a BIM model from an E57 point cloud file)
-* duraark-e57-metadata (Extracts metadata from an E57 point cloud file)
+* duraark-pc2bim
+* duraark-e57-metadata
 
 If you experience problems with the execution of the scripts have a look at the **Troubleshooting** section at the end of this page.
 
