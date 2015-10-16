@@ -25,12 +25,12 @@ Here we are using the file 'Nygade_Scan1005-1006.e57' as an example. Copy the fi
 C:\Users\duraark-storage\test\Nygade_Scan1005-1006.e57
 ```
 
-After the file is copied open a command line and navigate to the *duraark-installer-windows-x.x.x/components* folder (where *x.x.x* is the version number of the downloaded installer). There you have th script ```duraark-pc2bim.bat``` which expects the path to the E57 file as its only parameter. The path to the file has to be relative to the *C:\Users\duraark-storage* folder, so in our example the command line to call the script looks like this:
+After the file is copied open a command line and navigate to the *duraark-installer-windows-x.x.x/components* folder (where *x.x.x* is the version number of the downloaded installer). There you have th script ```duraark-pc2bim.bat``` which expects the path to the E57 file as its first parameter. The second parameter is the name of the output IFC file. The paths to the files have to be relative to the *C:\Users\duraark-storage* folder, so in our example the command line to call the script looks like this:
 
 > Ensure that your command line is navigated to the the *duraark-installer-windows-x.x.x/components* folder.
 
 ```
-duraark-pc2bim.bat test/Nygade_Scan1005-1006.e57
+duraark-pc2bim.bat test/Nygade_Scan1005-1006.e57 test/Nygade_Scan1005-1006.ifc
 ``` 
 
 > Be aware to use a slash '***/***' instead of a back-slash '***\***' which would be normal on Windows.
@@ -38,7 +38,7 @@ duraark-pc2bim.bat test/Nygade_Scan1005-1006.e57
 When the script finished it will output the file
 
 ```
-C:\Users\duraark-storage\test\Nygade_Scan1005-1006.e57.ifc
+C:\Users\duraark-storage\test\Nygade_Scan1005-1006.ifc
 ```
 
 with the reconstructed BIM model in IFC format.
