@@ -8,6 +8,8 @@ To perform these steps we provide a REST interface. The following description is
 
 ### Step 1 - Upload file(s)
 
+curl -i -F file=@/tmp/Nygade_Scan1005-1006.ifc http://localhost/api/v0.7/sessions/uploads/upload
+
 ### Step 2 - Create a new session
 
 ### Step 3 - Associate the uploaded files with the created session
