@@ -6,4 +6,4 @@ The **duraark-installer** - as the name says - installs the [DURAARK System](htt
 
 ### [Updating the DURAARK System](https://github.com/DURAARK/duraark-installer/wiki/Updating-the-DURAARK-System)
 
-### [Using components](https://github.com/DURAARK/duraark-installer/wiki/Using-components)
+### [Workflow Integration](https://github.com/DURAARK/duraark-installer/wiki/Integrate-DURAARK-into-your-workflow)
