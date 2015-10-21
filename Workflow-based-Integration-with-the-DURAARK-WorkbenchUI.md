@@ -12,4 +12,8 @@ curl -i -F file=@/tmp/Nygade_Scan1005-1006.ifc http://localhost/api/v0.7/session
 
 ### Step 2 - Create a new session
 
+curl -H "Content-Type: application/json" -X POST -d '{"label":"CURL","address":"CURL street 21","description":"test"}' http://localhost/api/v0.7/sessions/sessions
+
 ### Step 3 - Associate the uploaded files with the created session
+
+curl -H "Content-Type: application/json" -X POST -d '{"sessionId": 3, "files":[{"path":"/duraark-storage/uploads/upload-a83b055b-4d3e-4906-bcff-0abac0928a45/Nygade_Scan1005-1006.ifc"}]}' http://localhost/api/v0.7/sessions/sessions/addFilesToSession
