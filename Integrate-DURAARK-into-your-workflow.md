@@ -4,6 +4,8 @@ The first possibility to use DURAARK is designed in a very similar way: At some 
 
 The second possibility is to directly use the different APIs provided by the [DURAARK Service Platform](https://github.com/duraark/duraark-system) to have fine-grained control on how to use DURAARK's functionality.
 
-### Possibility #1: [Workflow-based Integration with the DURAARK WorkbenchUI]()
+### [Integration via the DURAARK WorkbenchUI](https://github.com/DURAARK/duraark-installer/wiki/Workflow-based-Integration-with-the-DURAARK-WorkbenchUI)
 
-### Possibility #2: [Customized Integration using the DURAARK Service Platform]()
+### [Integration via the DURAARK Service Platform](https://github.com/DURAARK/duraark-installer/wiki/Integration-via-the-DURAARK-Service-Platform)
+
+### [Integration via direct component usage](https://github.com/DURAARK/duraark-installer/wiki/Integration-via-direct-component-usage)
