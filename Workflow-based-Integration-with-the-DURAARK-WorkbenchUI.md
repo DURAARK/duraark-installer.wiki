@@ -10,7 +10,7 @@ To perform these steps we provide a REST interface. The following description is
 
 In this example we are going to create a session with two files, a BIM model (Nygade_Scan1005-1006.ifc) and a corresponding point cloud scan (Nygade_Scan1005-1006.e57), which are both located in the ```C:\tmp``` folder. The corresponding ```curl``` command line to upload the files is:
 
-```curl -i -F file=@C:\tmp\Nygade_Scan1005-1006.e57 -F file=@C:\tmp\Nygade_Scan1005-1006.ifc http://localhost/api/v0.7/sessions/uploads/upload```
+```curl -F file=@C:\tmp\Nygade_Scan1005-1006.e57 -F file=@C:\tmp\Nygade_Scan1005-1006.ifc http://localhost/api/v0.7/sessions/uploads/upload```
 
 A successful upload returns the following output:
 
@@ -38,6 +38,12 @@ A successful upload returns the following output:
 ```
 
 The output indicates that two files were uploaded to a certain ```path``` each. Metadata about the file like the ```size``` and the ```type``` are also returned.
+
+If the upload command does not work you can get more information on what is going on when using the ```-i -v``` flag for the curl command like so:
+
+```curl -i -v -F file=@C:\tmp\Nygade_Scan1005-1006.e57 -F file=@C:\tmp\Nygade_Scan1005-1006.ifc http://localhost/api/v0.7/sessions/uploads/upload```
+
+The output of the command then includes more information useful for debugging.
 
 ### Step 2 - Create a new session
 
