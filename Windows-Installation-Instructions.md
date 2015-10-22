@@ -36,12 +36,12 @@ Depending on your setup the URL of the [DURAARK System](https://github.com/duraa
 
 First select the "default" entry on the left and click the *settings* symbol (mark 1). This opens up the settings (mark 2). Here click the "Network" icon (mark 3) and then the "Port forward" button (mark 4). Add a new rule with the "+" icon (mark 5) and enter the following values (mark 6):
 
-Name: web (this is arbitrary)
-Protocol: TCP
-Host IP: leave empty
-Host port: 80
-Guest IP: leave empty
-Guest port: 80
+* Name: web (this is arbitrary)
+* Protocol: TCP
+* Host IP: leave empty
+* Host port: 80
+* Guest IP: leave empty
+* Guest port: 80
 
 After a click on "OK" (mark 7) open a browser an enter **http://localhost** in the address bar. DURAARK will show up at this address then.
 
