@@ -24,4 +24,4 @@ The DURAARK System opens up in your browser:
 
 ### Restarting the system
 
-When your computer is retstarted the DURAARK System will not be started automatically. To start it again execute the ```duraark-start``` executable in the downloaded and unzipped **duraark-installer-vx.x.x** folder ('x.x.x' stands for the version number).
+When your computer is restarted the DURAARK System will not be started automatically. To start it again execute the ```duraark-start``` executable in the downloaded and unzipped **duraark-installer-vx.x.x** folder ('x.x.x' stands for the version number).
