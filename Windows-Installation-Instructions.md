@@ -6,11 +6,13 @@
 
 4. Extract the ZIP file and run the **duraark-install** executable. Wait until the installer finishes, which may take several minutes to download the system, depending on the internet connection. Don't get confused by weird console windows, everything will be fine.
 
+5. After the **duraark-installer** is finished run the **duraark-start** executable.
+
 5. Start Kitematic again if it is not open. You should see something similar to this screenshot:
 
 ![DURAARK System started](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/duraark-installer-started.jpg)
 
-Klick on the **duraarkinstaller_web_1** item (see marker '1') and wait until you see the the DURAARK system in the preview windows. It can take a few minutes until the preview window is loaded, as DURAARK is starting in the background, which may take some minutes.
+Click on the **duraarkinstaller_web_1** item (see marker '1') and wait until you see the the DURAARK system in the preview windows. It can take a few minutes until the preview window is loaded, as DURAARK is starting in the background, which may take some minutes.
 
 After that click on the cog symbol (see marker '2'). This opens a window where you click on the URL (marked in the screenshot below). As web browser we strongly suggest Chrome or Thunderbird (opening the URL with Microsoft Edge on Windows 10 is not working for some reason).
 
