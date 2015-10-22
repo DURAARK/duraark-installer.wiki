@@ -22,6 +22,31 @@ The DURAARK System opens up in your browser:
 
 ![DURAARK System started](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/duraark-workbench.jpg)
 
+### (Optional) Make the system available at the URL 'http://localhost'
+
+Depending on your setup the URL of the [DURAARK System](https://github.com/duraark/duraark-system) the URL may differ on other systems. To have the system always accessible at the default URL **http://localhost** do the following (this step is *mandatory* if are plan to use the [windows integration script](https://github.com/DURAARK/duraark-installer/wiki/New-session-with-(Windows)-script)).
+
+1. Open "Oracle VM VirtualBox" from the start menu. You should see something similar to this screenshot:
+
+![VirtualBox default screenshot](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/virtualbox-default.png)
+
+2. To make the system available at **http://localhost** you have to add a *port forward rule*. This screenshot shows you how to do that:
+
+![VirtualBox port forwarding steps](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/virtualbox-port-forwarding.png)
+
+First select the "default" entry on the left and click the *settings* symbol (mark 1). This opens up the settings (mark 2). Here click the "Network" icon (mark 3) and then the "Port forward" button (mark 4). Add a new rule with the "+" icon (mark 5) and enter the following values (mark 6):
+
+Name: web (this is arbitrary)
+Protocol: TCP
+Host IP: leave empty
+Host port: 80
+Guest IP: leave empty
+Guest port: 80
+
+After a click on "OK" (mark 7) open a browser an enter **http://localhost** in the address bar. DURAARK will show up at this address then.
+
+You only have to do this setup once, it will persist on restarts of the system.
+
 ### Restarting the system
 
 When your computer is restarted the DURAARK System will not be started automatically. To start it again execute the ```duraark-start``` executable in the downloaded and unzipped **duraark-installer-vx.x.x** folder ('x.x.x' stands for the version number).
