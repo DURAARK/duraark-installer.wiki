@@ -18,4 +18,4 @@ create-session.bat "Label of my session" "Address of the session's building" "A 
 
 The first parameter is the label of the session, the second the address of the building, the third is a description of the session. All further arguments are files that you want to work with in the session. Note that the files must be written with their absolute path!
 
-3. Open the DURAARK System at **http://localhost/preingest** to see the newly added session.
+You can now open the DURAARK System at **http://localhost/preingest** to see the newly added session. Click on the session to see the added files.
