@@ -1,4 +1,10 @@
-[Documentation Home](https://github.com/DURAARK/duraark-installer/wiki)
+[Home](https://github.com/DURAARK/duraark-installer/wiki)
+
+[Windows Installation Instructions](https://github.com/DURAARK/duraark-installer/wiki/Windows-Installation-Instructions)
+
+[Updating the system](https://github.com/DURAARK/duraark-installer/wiki/Updating-the-DURAARK-System)
+
+[Workflow Integration](https://github.com/DURAARK/duraark-installer/wiki/Integrate-DURAARK-into-your-workflow)
 
 ---
 
