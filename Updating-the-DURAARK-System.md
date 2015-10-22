@@ -1,14 +1,16 @@
-1. To update the system simply first stop the system with the **duraark-stop** executable in the installer folder. 
+1. Download the newest **duraark-installer** from https://github.com/DURAARK/duraark-installer/releases and unzip it. That results in a folder **duraark-installer-windows-vX.Y.Z** (where X.Y.Z is the version number of the newest installer).
 
-2. Open Kitematic.
+2. Start **Kitematic** to ensure that it is working properly.
 
-3. Kitematic should look like the following screenshot:
+3. To update the system first stop the current system in running **duraark-installer-windows-vX.Y.Z/duraark-stop.exe**.
+
+4. Kitematic should look like in the following screenshot:
 
 ![System stopped screenshot](https://github.com/DURAARK/duraark-installer/blob/master/windows-installer/images/duraark-installer-stopped.png)
 
 It is important that the list on the left (marked red) is empty. If there are entries left remove them manually via the **X** symbol that appears when moving the mouse over the entry.
 
-4. Now execute the **duraark-update** executable which comes with the installer. After the update is finished use the **duraark-start** executable to restart the system.
+4. Now execute **duraark-installer-windows-vX.Y.Z/duraark-install.exe**. This will update the system to the newest version. After the process is finished use the **duraark-installer-windows-vX.Y.Z/duraark-start.exe** executable to start the system.
 
 5. Your Kitematic should now look like this:
 
