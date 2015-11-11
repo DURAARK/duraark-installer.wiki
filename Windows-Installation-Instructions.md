@@ -50,3 +50,13 @@ You only have to do this setup once, it will persist on restarts of the system.
 ### Restarting the system
 
 When your computer is restarted the DURAARK System will not be started automatically. To start it again execute the ```duraark-start``` executable in the downloaded and unzipped **duraark-installer-vx.x.x** folder ('x.x.x' stands for the version number).
+
+### Troubleshooting
+
+If you are experiencing problems with the DURAARK System (e.g. the landing page does not show up after an update of the system or after a computer restart) there are two possible actions to repair the system:
+
+1. From the **duraark-installer** folder execute the **duraark-stop** script first, followed by executing the **duraark-start**executable. This will restart the system and keeps the data that you added to the system (e.g. new building sessions).
+
+2. From the **duraark-installer** folder execute the **duraark-reset** script. This will start a fresh instance of the DURAARK System, but will also remove all building sessions that you added before.
+
+The first action is save to execute, you will not loose data. The second one destroys existing data, but will also resolve almost every issue.
